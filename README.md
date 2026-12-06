@@ -1,4 +1,4 @@
-# Indo - English Translator (Grok + Google + BERT + Dictionary)
+# Indonesia - English Translator
 
 Lightweight Indonesian to English translation with 4 backends:
 
@@ -13,6 +13,5 @@ Lightweight Indonesian to English translation with 4 backends:
 
 ```bash
 pip install -r requirements.txt
-pip install pytorch-pretrained-bert
 cp .env.example .env
 # Edit .env and put your XAI_API_KEY
