@@ -15,3 +15,8 @@ Lightweight Indonesian to English translation with 4 backends:
 pip install -r requirements.txt
 cp .env.example .env
 # Edit .env and put your XAI_API_KEY
+```
+
+## License
+
+This project is licensed under the **CeCILL-B** (or **CeCILL**) Free Software License Agreement. See the [LICENSE](LICENSE) file or [cecill.info](https://cecill.info/) for details.
